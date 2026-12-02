@@ -381,7 +381,7 @@
     "source": "WHO DON",
     "lat": -4.0,
     "lon": 21.8,
-    "status": "active"
+    "status": "resolved"
   },
   {
     "id": "bc060a838465",
@@ -2774,8 +2774,8 @@
     "country": "Cameroon",
     "countryIso3": "CMR",
     "date": "2022-05-16",
-    "cases": 6652,
-    "deaths": 134,
+    "cases": null,
+    "deaths": null,
     "summary": "Cholera \u2013 Cameroon",
     "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON374",
     "source": "WHO DON",
