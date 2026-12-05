@@ -1,5 +1,21 @@
 [
   {
+    "id": "eaf6ae07e5cf",
+    "disease": "Ebola disease caused by Bundibugyo virus",
+    "diseaseCategory": "hemorrhagic",
+    "country": "Democratic Republic of the Congo",
+    "countryIso3": "COD",
+    "date": "2026-12-04",
+    "cases": 12550,
+    "deaths": null,
+    "summary": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+    "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+    "source": "WHO DON",
+    "lat": -4.0,
+    "lon": 21.8,
+    "status": "active"
+  },
+  {
     "id": "4b2b67f42dce",
     "disease": "Influenza A(H5N1)",
     "diseaseCategory": "respiratory",
@@ -157,7 +173,7 @@
     "source": "WHO DON",
     "lat": -4.0,
     "lon": 21.8,
-    "status": "active"
+    "status": "resolved"
   },
   {
     "id": "66041084150f",
