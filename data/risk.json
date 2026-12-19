@@ -1147,20 +1147,20 @@
   },
   "IND": {
     "iso3": "IND",
-    "score": 18.8,
+    "score": 24.8,
     "level": "low",
-    "outbreakPressure": 24.3,
+    "outbreakPressure": 34.3,
     "vulnerability": 10.6,
     "readinessScore": 89.4,
     "factors": {
-      "outbreakCount": 12,
-      "activeCount": 1,
+      "outbreakCount": 13,
+      "activeCount": 2,
       "categoryBreakdown": {
-        "zoonotic": 8,
+        "zoonotic": 9,
         "vector-borne": 3,
         "other": 1
       },
-      "recentCount": 2
+      "recentCount": 3
     },
     "computedAt": "2026-12-19"
   },

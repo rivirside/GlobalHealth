@@ -1,5 +1,21 @@
 [
   {
+    "id": "320d862db486",
+    "disease": "Nipah virus infection",
+    "diseaseCategory": "zoonotic",
+    "country": "India",
+    "countryIso3": "IND",
+    "date": "2026-12-19",
+    "cases": null,
+    "deaths": null,
+    "summary": "Nipah virus infection-India",
+    "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+    "source": "WHO DON",
+    "lat": 20.6,
+    "lon": 79.0,
+    "status": "active"
+  },
+  {
     "id": "cdcd7f5627fa",
     "disease": "Ebola disease caused by Bundibugyo virus",
     "diseaseCategory": "hemorrhagic",
