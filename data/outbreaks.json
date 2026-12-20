@@ -1,5 +1,21 @@
 [
   {
+    "id": "fa3ab1bb2b82",
+    "disease": "Middle East respiratory syndrome (MERS)",
+    "diseaseCategory": "respiratory",
+    "country": "China",
+    "countryIso3": "CHN",
+    "date": "2026-12-20",
+    "cases": null,
+    "deaths": null,
+    "summary": "Middle East respiratory syndrome (MERS) - China",
+    "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+    "source": "WHO DON",
+    "lat": 35.9,
+    "lon": 104.2,
+    "status": "active"
+  },
+  {
     "id": "320d862db486",
     "disease": "Nipah virus infection",
     "diseaseCategory": "zoonotic",

@@ -485,21 +485,21 @@
   },
   "CHN": {
     "iso3": "CHN",
-    "score": 48.0,
-    "level": "moderate",
-    "outbreakPressure": 80.0,
+    "score": 57.0,
+    "level": "high",
+    "outbreakPressure": 95.0,
     "vulnerability": 0.0,
     "readinessScore": 100.0,
     "factors": {
-      "outbreakCount": 57,
-      "activeCount": 0,
+      "outbreakCount": 58,
+      "activeCount": 1,
       "categoryBreakdown": {
+        "respiratory": 50,
         "other": 1,
         "zoonotic": 3,
-        "respiratory": 49,
         "vector-borne": 4
       },
-      "recentCount": 0
+      "recentCount": 1
     },
     "computedAt": "2026-12-20"
   },
