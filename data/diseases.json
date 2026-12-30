@@ -5,10 +5,10 @@
     "category": "hemorrhagic",
     "outbreakCount": 145,
     "affectedCountries": [
-      "GIN",
-      "NGA",
       "UGA",
-      "COD"
+      "NGA",
+      "COD",
+      "GIN"
     ],
     "countryCount": 4,
     "totalCases": 96155,
@@ -26,12 +26,12 @@
     "category": "respiratory",
     "outbreakCount": 81,
     "affectedCountries": [
-      "SAU",
-      "LBN",
       "QAT",
+      "LBN",
       "ARE",
-      "OMN",
+      "SAU",
       "AUT",
+      "OMN",
       "THA",
       "BHR"
     ],
@@ -51,24 +51,24 @@
     "category": "vector-borne",
     "outbreakCount": 45,
     "affectedCountries": [
-      "GIN",
-      "TGO",
-      "NGA",
-      "MLI",
-      "SUR",
-      "VEN",
-      "GHA",
-      "AGO",
-      "GAB",
-      "COD",
-      "CHN",
-      "BRA",
-      "ETH",
-      "SEN",
       "NLD",
-      "UGA",
+      "FRA",
+      "MLI",
+      "VEN",
+      "COD",
+      "ETH",
+      "TGO",
       "KEN",
-      "FRA"
+      "BRA",
+      "GAB",
+      "AGO",
+      "NGA",
+      "GHA",
+      "CHN",
+      "SUR",
+      "UGA",
+      "GIN",
+      "SEN"
     ],
     "countryCount": 18,
     "totalCases": 12810,
@@ -104,25 +104,25 @@
     "category": "diarrheal",
     "outbreakCount": 30,
     "affectedCountries": [
-      "COD",
-      "AGO",
-      "PAK",
-      "COG",
-      "MOZ",
-      "ZMB",
-      "LBN",
-      "MWI",
-      "ZWE",
-      "CMR",
-      "NER",
-      "TZA",
       "HTI",
-      "TGO",
-      "BEN",
+      "MOZ",
+      "ZWE",
+      "SOM",
+      "NER",
+      "MWI",
+      "KEN",
       "NGA",
       "DZA",
-      "SOM",
-      "KEN"
+      "COD",
+      "TZA",
+      "TGO",
+      "ZMB",
+      "PAK",
+      "COG",
+      "AGO",
+      "LBN",
+      "CMR",
+      "BEN"
     ],
     "countryCount": 19,
     "totalCases": 191503,
@@ -140,21 +140,21 @@
     "category": "respiratory",
     "outbreakCount": 29,
     "affectedCountries": [
-      "MEX",
-      "ITA",
-      "POL",
-      "CHL",
-      "KHM",
-      "AUS",
-      "VNM",
       "ECU",
-      "LAO",
-      "RUS",
       "CHN",
       "IND",
+      "GBR",
+      "MEX",
+      "CHL",
       "ESP",
-      "USA",
-      "GBR"
+      "LAO",
+      "VNM",
+      "ITA",
+      "KHM",
+      "POL",
+      "AUS",
+      "RUS",
+      "USA"
     ],
     "countryCount": 15,
     "totalCases": 1937,
@@ -172,14 +172,14 @@
     "category": "hemorrhagic",
     "outbreakCount": 29,
     "affectedCountries": [
-      "GIN",
       "GNQ",
-      "GHA",
-      "TZA",
       "RWA",
+      "TZA",
       "ETH",
+      "KEN",
+      "GHA",
       "UGA",
-      "KEN"
+      "GIN"
     ],
     "countryCount": 8,
     "totalCases": 464,
@@ -197,26 +197,26 @@
     "category": "vector-borne",
     "outbreakCount": 28,
     "affectedCountries": [
-      "TTO",
       "PAN",
-      "USA",
       "FRA",
-      "DOM",
-      "ECU",
-      "MDV",
-      "PRY",
-      "CUB",
-      "ARG",
-      "PNG",
-      "HTI",
-      "CPV",
+      "BOL",
       "HND",
+      "IND",
+      "CUB",
+      "DOM",
+      "HTI",
+      "PNG",
       "CHL",
       "VNM",
+      "CPV",
+      "ECU",
+      "TTO",
       "VEN",
+      "ARG",
+      "PRY",
       "PER",
-      "IND",
-      "BOL"
+      "MDV",
+      "USA"
     ],
     "countryCount": 20,
     "totalCases": 196,
@@ -234,16 +234,16 @@
     "category": "hemorrhagic",
     "outbreakCount": 23,
     "affectedCountries": [
-      "GIN",
+      "NLD",
+      "DEU",
+      "SWE",
       "TGO",
+      "GBR",
       "NGA",
-      "BEN",
       "LBR",
       "BFA",
-      "SWE",
-      "DEU",
-      "NLD",
-      "GBR"
+      "GIN",
+      "BEN"
     ],
     "countryCount": 10,
     "totalCases": 5186,
@@ -261,26 +261,26 @@
     "category": "vaccine-preventable",
     "outbreakCount": 20,
     "affectedCountries": [
-      "SSD",
       "ETH",
-      "MAR",
-      "USA",
-      "MEX",
-      "LBN",
-      "BDI",
-      "IDN",
       "NPL",
-      "PRY",
-      "MDG",
-      "TUN",
       "ZAF",
-      "BGD",
-      "CAF",
-      "CHL",
       "SOM",
+      "MAR",
+      "MDG",
       "BRA",
+      "BDI",
+      "CHL",
+      "JPN",
+      "SSD",
       "AFG",
-      "JPN"
+      "CAF",
+      "PRY",
+      "BGD",
+      "TUN",
+      "LBN",
+      "MEX",
+      "IDN",
+      "USA"
     ],
     "countryCount": 20,
     "totalCases": 16629,
@@ -298,19 +298,19 @@
     "category": "vector-borne",
     "outbreakCount": 19,
     "affectedCountries": [
+      "TLS",
       "IRN",
+      "JAM",
+      "PAK",
+      "AFG",
       "LKA",
       "TCD",
-      "TLS",
       "CHL",
-      "JAM",
+      "ESP",
       "BFA",
       "URY",
-      "AFG",
-      "PAK",
       "NPL",
-      "BGD",
-      "ESP"
+      "BGD"
     ],
     "countryCount": 13,
     "totalCases": 222160,
@@ -328,15 +328,15 @@
     "category": "zoonotic",
     "outbreakCount": 15,
     "affectedCountries": [
-      "CAF",
-      "NGA",
-      "SWE",
-      "CMR",
       "COD",
       "SGP",
+      "SWE",
+      "GBR",
+      "NGA",
+      "CAF",
       "ZAF",
-      "USA",
-      "GBR"
+      "CMR",
+      "USA"
     ],
     "countryCount": 9,
     "totalCases": 4757,
@@ -354,17 +354,17 @@
     "category": "vector-borne",
     "outbreakCount": 13,
     "affectedCountries": [
-      "ITA",
-      "TCD",
-      "CHE",
-      "SDN",
+      "FRA",
+      "KEN",
       "ARG",
+      "TCD",
       "COG",
       "MYT",
+      "SDN",
       "REU",
+      "ITA",
       "USA",
-      "KEN",
-      "FRA"
+      "CHE"
     ],
     "countryCount": 11,
     "totalCases": 138001,
@@ -382,8 +382,8 @@
     "category": "zoonotic",
     "outbreakCount": 12,
     "affectedCountries": [
-      "BGD",
-      "IND"
+      "IND",
+      "BGD"
     ],
     "countryCount": 2,
     "totalCases": 15,
@@ -401,13 +401,13 @@
     "category": "vector-borne",
     "outbreakCount": 11,
     "affectedCountries": [
-      "MRT",
       "NER",
-      "KEN",
       "CHN",
+      "KEN",
+      "GMB",
+      "MRT",
       "MYT",
-      "SEN",
-      "GMB"
+      "SEN"
     ],
     "countryCount": 7,
     "totalCases": 47,
@@ -425,12 +425,12 @@
     "category": "vaccine-preventable",
     "outbreakCount": 9,
     "affectedCountries": [
-      "MEX",
-      "SAU",
+      "COD",
       "TGO",
       "NGA",
       "LBR",
-      "COD",
+      "SAU",
+      "MEX",
       "USA"
     ],
     "countryCount": 7,
@@ -467,8 +467,8 @@
     "category": "zoonotic",
     "outbreakCount": 8,
     "affectedCountries": [
-      "MDG",
-      "COD"
+      "COD",
+      "MDG"
     ],
     "countryCount": 2,
     "totalCases": 1981,
@@ -487,9 +487,9 @@
     "outbreakCount": 6,
     "affectedCountries": [
       "NER",
-      "NAM",
       "TCD",
-      "NGA"
+      "NGA",
+      "NAM"
     ],
     "countryCount": 4,
     "totalCases": 1233,
@@ -508,11 +508,11 @@
     "outbreakCount": 6,
     "affectedCountries": [
       "MWI",
-      "PHL",
-      "PNG",
       "PAK",
-      "USA",
-      "MOZ"
+      "PNG",
+      "MOZ",
+      "PHL",
+      "USA"
     ],
     "countryCount": 6,
     "totalCases": 1,
@@ -530,10 +530,10 @@
     "category": "vaccine-preventable",
     "outbreakCount": 5,
     "affectedCountries": [
-      "GIN",
-      "BGD",
       "YEM",
-      "NGA"
+      "NGA",
+      "BGD",
+      "GIN"
     ],
     "countryCount": 4,
     "totalCases": 6725,
@@ -552,8 +552,8 @@
     "outbreakCount": 4,
     "affectedCountries": [
       "ESP",
-      "AUS",
-      "ZAF"
+      "ZAF",
+      "AUS"
     ],
     "countryCount": 3,
     "totalCases": 222,
@@ -572,8 +572,8 @@
     "outbreakCount": 4,
     "affectedCountries": [
       "PAN",
-      "USA",
-      "BRA"
+      "BRA",
+      "USA"
     ],
     "countryCount": 3,
     "totalCases": 4935,
@@ -591,9 +591,9 @@
     "category": "respiratory",
     "outbreakCount": 4,
     "affectedCountries": [
+      "THA",
       "CHN",
-      "JPN",
-      "THA"
+      "JPN"
     ],
     "countryCount": 3,
     "totalCases": 82,
@@ -647,9 +647,9 @@
     "category": "vector-borne",
     "outbreakCount": 3,
     "affectedCountries": [
-      "ETH",
       "PAK",
-      "COD"
+      "COD",
+      "ETH"
     ],
     "countryCount": 3,
     "totalCases": 42259,
@@ -667,8 +667,8 @@
     "category": "other",
     "outbreakCount": 2,
     "affectedCountries": [
-      "BFA",
-      "SSD"
+      "SSD",
+      "BFA"
     ],
     "countryCount": 2,
     "totalCases": 2094,
@@ -686,8 +686,8 @@
     "category": "zoonotic",
     "outbreakCount": 2,
     "affectedCountries": [
-      "ZMB",
-      "THA"
+      "THA",
+      "ZMB"
     ],
     "countryCount": 2,
     "totalCases": null,
@@ -819,8 +819,8 @@
     "category": "diarrheal",
     "outbreakCount": 2,
     "affectedCountries": [
-      "USA",
-      "FRA"
+      "FRA",
+      "USA"
     ],
     "countryCount": 2,
     "totalCases": 159,
@@ -838,8 +838,8 @@
     "category": "other",
     "outbreakCount": 2,
     "affectedCountries": [
-      "USA",
-      "CAN"
+      "CAN",
+      "USA"
     ],
     "countryCount": 2,
     "totalCases": 16,
